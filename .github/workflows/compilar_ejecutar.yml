@@ -9,10 +9,10 @@ jobs:
       
     steps:
       - name: Descargar repositorio
-	uses: actions/checkout@v5
+        uses: actions/checkout@v5
 
       - name: Compilar 
-	run: javac -d out src/Hola.java
+	    run: javac -d out src/Hola.java
 
       - name: Ejecutar desde la carpeta de salida 
-	run: java -cp out Hola
+	    run: java -cp out Hola
