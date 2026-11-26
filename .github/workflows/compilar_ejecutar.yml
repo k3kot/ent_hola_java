@@ -16,6 +16,3 @@ jobs:
 
 			- name: Ejecutar desde la carpeta de salida 
 			  run: java -cp out Hola
-
-			- name: Ejecutar  
-			  run: java -cp out Hola.java
