@@ -1,0 +1,21 @@
+name: compilar_ejecutar_Hola
+
+on:
+	push:
+
+jobs:
+	compilar_y_ejecutar:
+		runs-on: ubuntu-latest
+
+		steps:
+			- name: Descargar repositorio
+			  uses: actions/checkout@v5
+
+			- name: Compilar 
+			  run: javac -d out src/Hola.java
+
+			- name: Ejecutar desde la carpeta de salida 
+			  run: java -cp out Hola
+
+			- name: Ejecutar  
+			  run: java -cp out Hola.java
